@@ -3,7 +3,7 @@ MVP de conclusão da sprint de Análise de Dados e Boas Práticas que compõe a 
 
 # Análise Exploratória da Demanda de Reservas por Tipo de Quarto e Diária Média: Resort Hotel vs. City Hotel
 
-[![Open In Colab](https://google.com](https://colab.research.google.com/drive/172ESrEgm4l49PE_qW4a8mo0Gs_ZYEVi5))
+Link do Colab (https://colab.research.google.com/drive/172ESrEgm4l49PE_qW4a8mo0Gs_ZYEVi5)
 
 Projeto desenvolvido como **MVP (Minimum Viable Product)** da disciplina de **Análise de Dados e Boas Práticas** da Pós-Graduação em Ciência de Dados e Analytics da **PUC-Rio**.
 
